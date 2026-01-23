@@ -1,4 +1,4 @@
-from my_modules import option_1_module, option_2_module
+from my_modules import option_1_module, option_2_module, option_4_module
 
 """
 Python Program Menu Selector
@@ -80,7 +80,7 @@ def main():
             case "3":
                 print("Place holder for option 3")
             case "4":
-                print("Place holder for option 5")
+                option_4_module.main()
             case "5":
                 print("Thank you for using this program! Now terminating...")
                 return
