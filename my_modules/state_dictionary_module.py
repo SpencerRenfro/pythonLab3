@@ -1,3 +1,9 @@
+"""
+This module is a dictionary of all the states
+and respective information entered in alphabetical
+order.
+"""
+
 states = {
     "Alabama": {"abbr": "AL", "capital": "Montgomery", "population": 5237750, "flower": "Camellia"},
     "Alaska": {"abbr": "AK", "capital": "Juneau", "population": 747379, "flower": "Forget-me-not"},

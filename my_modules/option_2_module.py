@@ -1,7 +1,16 @@
+"""
+This module is for running option 2 from
+the selection menu.
+"""
+
 from my_modules import state_dictionary_module
 
 
 def get_user_input():
+    """
+    This prompts the user for a state nam e or abbreviation,
+    then returns that string.
+    """
     state = input("""
     Enter a state name or state abbreviation
     """)
@@ -9,6 +18,12 @@ def get_user_input():
 
 
 def validate_user_input(input_state):
+    """
+    Takes the user input, which is either
+     a state name or abbreviation of a state,
+     converts it to upper, then searches the states
+     dictionary for a match
+    """
     input_state = input_state.upper()
 
     for state in state_dictionary_module.states:
@@ -24,6 +39,8 @@ def main():
     """
     Module-level main function.
     Can be run independently or called from main.py
+    gets user input, validates it, and loops if inccorect input
+    is entered. Then prints the state information.
     """
     while True:
 
@@ -41,6 +58,7 @@ def main():
             f"Flower: {state_dictionary_module.states[state]['flower']}"
         )
         break
+
 
 if __name__ == "__main__":
     main()

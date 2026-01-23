@@ -1,5 +1,3 @@
-from my_modules import option_1_module, option_2_module, option_4_module
-
 """
 Python Program Menu Selector
 
@@ -9,6 +7,7 @@ generates a result.
 Author: Spencer Renfro
 Date: 2026-01-22
 """
+from my_modules import option_1_module, option_2_module, option_4_module
 
 
 def print_welcome_message():
