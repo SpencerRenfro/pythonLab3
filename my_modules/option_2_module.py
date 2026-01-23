@@ -4,7 +4,9 @@ the selection menu.
 """
 
 from my_modules import state_dictionary_module
-
+import cv2
+import matplotlib.pyplot as plt
+from PIL import Image
 
 def get_user_input():
     """
@@ -57,6 +59,17 @@ def main():
             f"Population: {state_dictionary_module.states[state]['population']:,} | "
             f"Flower: {state_dictionary_module.states[state]['flower']}"
         )
+        ##add the path for the flower_images folder
+        path = "./flower_images/"
+        '''
+        img = plt.imread(path + state_dictionary_module.states[state]['path'])
+        resized = cv2.resize(img, (600,400))
+        plt.imshow(state, resized)
+        '''
+        ##Use PIL
+        img = Image.open(path + state_dictionary_module.states[state]['path'])
+        img.resize((600,400))
+        img.show()
         break
 
 

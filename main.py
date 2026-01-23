@@ -7,7 +7,7 @@ generates a result.
 Author: Spencer Renfro
 Date: 2026-01-22
 """
-from my_modules import option_1_module, option_2_module, option_4_module
+from my_modules import option_1_module, option_2_module, option_3_module, option_4_module
 
 
 def print_welcome_message():
@@ -77,7 +77,7 @@ def main():
             case "2":
                 option_2_module.main()
             case "3":
-                print("Place holder for option 3")
+                option_3_module.main()
             case "4":
                 option_4_module.main()
             case "5":
